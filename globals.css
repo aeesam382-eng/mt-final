@@ -1,0 +1,23 @@
+*{box-sizing:border-box}body{margin:0;background:#0e0b05;color:#f3ead2;font:16px/1.5 Georgia,'Times New Roman',serif}
+.vip body,body.vip{background:linear-gradient(160deg,#2a1d04,#0e0b05 60%)}
+.wrap{max-width:720px;margin:0 auto;padding:12px 14px 90px}
+h1,h2,h3{margin:.4em 0;color:#d4af37}
+.hd{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #3a2e10}
+.hd b{font-size:22px;color:#d4af37}.sp{flex:1}
+.nav{display:flex;gap:6px;overflow-x:auto;padding:8px 0;position:sticky;top:0;background:#0e0b05;z-index:5}
+.nav button{white-space:nowrap}
+button,.btn{background:#d4af37;color:#1a1303;border:0;padding:9px 14px;border-radius:8px;font:600 15px Georgia,serif;cursor:pointer;text-decoration:none;display:inline-block}
+button.g{background:#241c08;color:#d4af37;border:1px solid #5a4818}button.on{outline:2px solid #fff}
+button:disabled{opacity:.4}
+input,select,textarea{background:#1a1404;color:#f3ead2;border:1px solid #5a4818;border-radius:8px;padding:9px;font:inherit;width:100%;margin:4px 0}
+.card{background:#171103;border:1px solid #3a2e10;border-radius:12px;padding:12px;margin:10px 0}
+.vipcard{background:linear-gradient(135deg,#6b4e08,#d4af37 50%,#6b4e08);color:#1a1303}.vipcard h3{color:#1a1303}
+.big{display:block;text-align:center;font-size:20px;padding:18px;margin:8px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row>input{flex:1;min-width:120px}
+.badge{background:#d4af37;color:#1a1303;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:700}
+.warn{background:#4a1d10;border:1px solid #b5502f;padding:10px;border-radius:8px;margin:8px 0}
+.msg{padding:4px 0;border-bottom:1px solid #261d08;word-break:break-word}.msg small{color:#9a8a5a}
+.bar{height:10px;background:#261d08;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:#d4af37}
+pre{white-space:pre-wrap;background:#120d02;padding:10px;border-radius:8px;border:1px solid #3a2e10}
+.mut{color:#9a8a5a;font-size:14px}.stat{font-size:26px;color:#d4af37}
